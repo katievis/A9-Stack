@@ -1,0 +1,5 @@
+C:/Users/katie/A9-Stack/build/CMakeFiles/dsac.dir
+C:/Users/katie/A9-Stack/build/CMakeFiles/my_test.dir
+C:/Users/katie/A9-Stack/build/CMakeFiles/test.dir
+C:/Users/katie/A9-Stack/build/CMakeFiles/edit_cache.dir
+C:/Users/katie/A9-Stack/build/CMakeFiles/rebuild_cache.dir

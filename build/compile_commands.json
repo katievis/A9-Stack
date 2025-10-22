@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/katie/A9-Stack/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/dsac.dir/includes_CXX.rsp -g -std=gnu++23 -o CMakeFiles\\dsac.dir\\src\\main.cpp.obj -c C:\\Users\\katie\\A9-Stack\\src\\main.cpp",
+  "file": "C:/Users/katie/A9-Stack/src/main.cpp",
+  "output": "CMakeFiles/dsac.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/katie/A9-Stack/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  @CMakeFiles/my_test.dir/includes_CXX.rsp -g -std=gnu++23 -o CMakeFiles\\my_test.dir\\tests\\test.cpp.obj -c C:\\Users\\katie\\A9-Stack\\tests\\test.cpp",
+  "file": "C:/Users/katie/A9-Stack/tests/test.cpp",
+  "output": "CMakeFiles/my_test.dir/tests/test.cpp.obj"
+}
+]
